@@ -8,6 +8,8 @@ Here is setup.exe i've created (include Ezz Boiii, Tic-80, etc...) with Inno Set
 4. Execute the setup.exe of the app you want
 5. Enjoy !
 
+   _________________________________________________________________
+
 # Setup.exe-i-ve-created (Guide Français) 
 Voici setup.exe que j'ai créés (incluant Ezz Boiii, Tic-80, etc...) avec Inno Setup 6. 
 
