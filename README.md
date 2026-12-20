@@ -1,5 +1,5 @@
 # Setup.exe-i-ve-created (English Guide)
-Here is setup.exe i've created (include Ezz Boiii, Tic-80, etc...) with Inno Setup 6.
+Here is setup.exe i've created (include Ezz Boiii, Tic-80, etc...) with Inno Setup.
 
 # You just have to...
 1. Download the .zip from the release
@@ -19,7 +19,7 @@ Here is setup.exe i've created (include Ezz Boiii, Tic-80, etc...) with Inno Set
    _________________________________________________________________
 
 # Setup.exe-i-ve-created (Guide Français) 
-Voici setup.exe que j'ai créés (incluant Ezz Boiii, Tic-80, etc...) avec Inno Setup 6. 
+Voici setup.exe que j'ai créés (incluant Ezz Boiii, Tic-80, etc...) avec Inno Setup. 
 
 # Tu dois juste... 
 1. Télécharger les.zip de la version
