@@ -6,7 +6,15 @@ Here is setup.exe i've created (include Ezz Boiii, Tic-80, etc...) with Inno Set
 2. Extract the .zip
 3. Open the folder
 4. Execute the setup.exe of the app you want
-5. Enjoy !
+5. Do the install
+6. Enjoy !
+
+### Or
+
+1. Click the setup.exe on the release to download
+2. Execute the setup.exe of the app you downloaded
+3. Do the install
+4. Enjoy !
 
    _________________________________________________________________
 
@@ -18,4 +26,12 @@ Voici setup.exe que j'ai créés (incluant Ezz Boiii, Tic-80, etc...) avec Inno 
 2. Extraire le.zip
 3. Ouvrez le dossier
 4. Exécutez les setup.exe de l'application que vous souhaitez avoir
-5. Profitez-en !
+5. Faites les installations
+6. Profitez-en !
+
+### Ou
+
+1. Cliquer sur le setup.exe sur la release pour télécharger
+2. Exécutez le setup.exe de l'application que vous avez télécharger
+3. Faites l'installation
+4. Profitez-en !
